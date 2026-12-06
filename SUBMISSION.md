@@ -1,6 +1,6 @@
 **Submission Header:** Problem 2 – Illiquid Asset Valuation & Uncertainty Calibration
-**Candidate Name:** [FILL]
-**Institution & Roll Identifier:** [FILL: College | Roll No.]
+**Candidate Name:** Lovesh Chittora
+**Institution & Roll Identifier:** Vellore Institute of Technology | 23BAI10985
 **GitHub Repository Link:** https://github.com/chittoralovesh/yubi
 **Target Commit Hash:** [FILL]
 
